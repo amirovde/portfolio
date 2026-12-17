@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="bs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontakt | Amir Sarajlić – 2036.</title>
+    <link rel="icon" href="images/alien.png">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+    <header>
+        <div class="wrap bar">
+            <a class="logo" href="index.html"><img src="images/alien.png" alt="Ljubičasti vanzemaljac" aria-hidden="true">amirovde</a>
+            <nav>
+                <a href="index.html">Početna</a>
+                <a href="skills.html">Vještine</a>
+                <a href="projects.html">Projekti</a>
+                <a href="blog.html">Blog</a>
+                <a href="contact.html" aria-current="page">Kontakt</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="wrap content">
+        <p class="year">Portfolio iz 2036.</p>
+        <h1>Kontakt<span></span></h1>
+        <p>Ako imaš ideju za zajednički projekat ili preporuku za dobru knjigu, javi se.</p>
+
+        <div class="columns contact">
+            <form action="mailto:amirsarajlic5@gmail.com" method="post" enctype="text/plain">
+                <fieldset>
+                    <legend>Pošalji poruku</legend>
+                    <label for="name">Ime i prezime *</label>
+                    <input id="name" name="name" type="text" required>
+
+                    <label for="email">E-mail *</label>
+                    <input id="email" name="email" type="email" required>
+
+                    <label for="topic">Tema</label>
+                    <select id="topic" name="topic">
+                        <option>Saradnja</option>
+                        <option>Pitanje o projektu</option>
+                        <option>Preporuka knjige</option>
+                        <option>Ostalo</option>
+                    </select>
+
+                    <label for="website">Tvoja stranica</label>
+                    <input id="website" name="website" type="url" placeholder="https://">
+
+                    <label for="message">Poruka *</label>
+                    <textarea id="message" name="message" rows="5" required></textarea>
+                </fieldset>
+                <p class="note">Polja sa * su obavezna. Poruku šalješ iz svoje aplikacije za e-mail.</p>
+                <button class="button primary" type="submit">Otvori u e-mail aplikaciji</button>
+            </form>
+
+            <section>
+                <h2>Moji podaci</h2>
+                <a href="mailto:amirsarajlic5@gmail.com">amirsarajlic5@gmail.com</a>
+                <p><a href="amir.vcf" download>Preuzmi kontakt (.vcf)</a></p>
+                <h2>Sarajevo</h2>
+                <p>Ovdje sam studirao na PMF-u.</p>
+                <iframe title="Karta Sarajeva" src="https://www.openstreetmap.org/export/embed.html?bbox=18.374%2C43.845%2C18.438%2C43.874&amp;layer=mapnik" loading="lazy"></iframe>
+                <a href="https://www.openstreetmap.org/#map=14/43.859/18.406">Otvori veću kartu</a>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <div class="wrap bar">
+            <span>© 2036. Amir Sarajlić</span>
+            <div class="links">
+                <a href="https://github.com/amirovde">GitHub</a>
+                <a href="https://www.linkedin.com/in/amir-sarajlic/">LinkedIn</a>
+                <a href="mailto:amirsarajlic5@gmail.com">E-mail</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

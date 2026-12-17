@@ -1,0 +1,587 @@
+* {
+    box-sizing: border-box;
+}
+
+:root {
+    --background: #0c0d16;
+    --panel: #141521;
+    --line: #2a2b3d;
+    --text: #f6f4fc;
+    --muted: #c1c1d2;
+    --purple: #bea2ff;
+    --light: #ddcaff;
+    --clear: transparent;
+}
+
+/* okvir stranice */
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: grid;
+    grid-template-rows: auto 1fr auto;
+    font-family: "Segoe UI", Arial, sans-serif;
+    font-size: 1.0625rem;
+    line-height: 1.65;
+    color: var(--muted);
+    background: var(--background);
+}
+
+.wrap {
+    width: 86%;
+    max-width: 1120px;
+    margin: auto;
+}
+
+.content {
+    margin: 0 auto;
+    padding: 3.5rem 0 5rem;
+}
+
+h1, h2, caption, legend {
+    color: var(--text);
+    line-height: 1.15;
+    margin: 0;
+    font-weight: 700;
+}
+
+h1 {
+    font-size: 3.5rem;
+    letter-spacing: -0.04em;
+}
+
+h1 span, a, summary, time {
+    color: var(--purple);
+}
+
+h2, caption, legend {
+    font-size: 1.9rem;
+    letter-spacing: -0.025em;
+    margin-bottom: 1.2rem;
+}
+
+a:hover, a:focus, summary:hover, summary:focus {
+    color: var(--light);
+}
+
+a:focus, summary:focus, button:focus, input:focus, select:focus, textarea:focus {
+    outline: 2px solid var(--purple);
+    outline-offset: 4px;
+}
+
+/* navigacija i dno */
+header {
+    border-bottom: 1px solid var(--line);
+}
+
+.bar, .logo, nav, .links, .buttons, .button, .now li {
+    display: flex;
+    align-items: center;
+}
+
+.bar {
+    justify-content: space-between;
+    min-height: 5rem;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.bar a, .button {
+    text-decoration: none;
+}
+
+.logo {
+    font-size: 1.35rem;
+    font-weight: bold;
+    line-height: normal;
+    color: var(--text);
+    gap: 0.75rem;
+    min-height: 44px;
+}
+
+img, .hero {
+    image-rendering: pixelated;
+}
+
+.logo img {
+    width: 2.1rem;
+}
+
+nav, .links {
+    gap: 2rem;
+}
+
+nav {
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: var(--muted);
+    font-weight: 500;
+    padding: 0.6rem 0;
+    min-height: 44px;
+    border-bottom: 2px solid var(--clear);
+}
+
+nav a[aria-current], nav a:hover, nav a:focus {
+    color: var(--purple);
+    border-color: var(--purple);
+}
+
+footer {
+    border-top: 1px solid var(--line);
+    font-size: 0.95rem;
+}
+
+/* pocetna */
+.hero {
+    position: relative;
+    background: linear-gradient(to right, var(--background) 5%, var(--clear) 62%),
+                url("images/valley.png") center right / cover no-repeat;
+    border-bottom: 1px solid var(--line);
+    padding: 5rem 0;
+    min-height: 38vw;
+    display: flex;
+}
+
+/* zmaj iznad jezera */
+.dragon {
+    position: absolute;
+    top: 22%;
+    right: 21%;
+    width: 24%;
+    pointer-events: none;
+}
+
+.dragon img {
+    width: 100%;
+}
+
+.year, time {
+    font-size: 0.94rem;
+    font-weight: bold;
+    line-height: normal;
+    color: var(--purple);
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    margin: 0 0 1rem;
+}
+
+.hero h1 {
+    font-size: 4.75rem;
+}
+
+.intro {
+    max-width: 28rem;
+    font-size: 1.25rem;
+    margin: 1.2rem 0 2rem;
+}
+
+.buttons {
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.button {
+    justify-content: center;
+    gap: 0.7rem;
+    font: inherit;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    background: var(--background);
+    color: var(--text);
+    border: 1px solid var(--purple);
+    border-radius: 6px;
+    padding: 0.75rem 1.35rem;
+    min-height: 44px;
+}
+
+.button img {
+    width: 1.15rem;
+}
+
+.button.primary {
+    background: var(--purple);
+    color: var(--background);
+}
+
+.button:hover, .button:focus {
+    background: var(--panel);
+    color: var(--light);
+}
+
+.primary:hover, .primary:focus {
+    background: var(--light);
+    color: var(--background);
+}
+
+.columns {
+    display: grid;
+    grid-template-columns: 1.7fr 1fr;
+    gap: 8%;
+    align-items: start;
+}
+
+.icon {
+    width: 1.7rem;
+    margin-right: 0.75rem;
+}
+
+aside, .gallery article, .topics {
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+}
+
+aside {
+    padding: 1.6rem 2rem;
+}
+
+aside h2, .gallery h2 {
+    font-size: 1.4rem;
+}
+
+.now {
+    padding: 0;
+    margin: 0;
+    list-style: none;
+}
+
+.now li {
+    gap: 1.2rem;
+    padding: 0.8rem 0;
+    font-size: 0.9rem;
+    border-top: 1px solid var(--line);
+}
+
+.now img {
+    width: 2rem;
+}
+
+.now span {
+    display: block;
+    font-size: 1.05rem;
+    color: var(--text);
+}
+
+/* vjestine */
+.skills .columns {
+    margin-top: 3.5rem;
+}
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+}
+
+caption, th, td {
+    text-align: left;
+    padding: 0.8rem;
+}
+
+caption {
+    padding-left: 0;
+}
+
+th {
+    color: var(--text);
+}
+
+thead, tbody tr:nth-child(even) {
+    background: var(--panel);
+}
+
+/* ikone uz nazive */
+td span {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    margin: 0.2rem 1rem 0.2rem 0;
+}
+
+td img {
+    width: 1.8rem;
+}
+
+dt, h3 {
+    font-weight: 600;
+    color: var(--text);
+}
+
+dd {
+    margin: 0 0 1rem;
+}
+
+.job {
+    padding-left: 1.3rem;
+    border-left: 2px solid var(--line);
+    margin: 2rem 0;
+}
+
+.job p, .job h3 {
+    margin: 0.5rem 0;
+}
+
+.records {
+    list-style: none;
+    margin: 0 0 2.5rem;
+    padding: 0;
+}
+
+.records li {
+    display: flex;
+    gap: 1rem;
+    padding: 0.75rem 0;
+    border-bottom: 1px solid var(--line);
+}
+
+.records time {
+    line-height: inherit;
+    margin: 0;
+}
+
+.badges li {
+    align-items: center;
+}
+
+.badges img {
+    width: 3.5rem;
+}
+
+.badges time {
+    display: block;
+}
+
+/* projekti */
+.gallery {
+    display: grid;
+    /* grid-template-columns: repeat(3, 1fr); ne stane na telefonu */
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.5rem;
+    margin-top: 2.5rem;
+}
+
+.gallery article {
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+.gallery img {
+    width: 100%;
+    display: block;
+    image-rendering: auto;
+    cursor: zoom-in;
+}
+
+.gallery a:hover, .gallery a:focus {
+    outline: 3px solid var(--purple);
+    outline-offset: -3px;
+}
+
+.gallery .year {
+    margin: 1.3rem 1.3rem 0.5rem;
+    font-size: 0.875rem;
+    letter-spacing: 0.06em;
+}
+
+.gallery h2 {
+    margin: 0 1.3rem;
+}
+
+.gallery p {
+    margin: 0.7rem 1.3rem 1.5rem;
+}
+
+.gallery .tech {
+    margin: auto 1.3rem 1.3rem;
+    font-size: 0.95rem;
+    color: var(--light);
+}
+
+/* blog */
+.blog {
+    max-width: 760px;
+}
+
+.topics {
+    padding: 1rem 1rem 1rem 2.75rem;
+    line-height: 2;
+}
+
+.blog article {
+    padding: 2rem 0;
+    border-bottom: 1px solid var(--line);
+    margin-bottom: 1rem;
+}
+
+.blog h2, .contact {
+    margin-top: 1rem;
+}
+
+summary {
+    cursor: pointer;
+}
+
+blockquote {
+    border-left: 3px solid var(--purple);
+    padding-left: 1rem;
+    margin: 1rem 0;
+    font-style: italic;
+}
+
+/* kontakt */
+.contact {
+    grid-template-columns: 1.3fr 1fr;
+    padding-top: 2rem;
+}
+
+fieldset {
+    min-width: 0;
+    padding: 0;
+    border: 0;
+    margin: 0;
+}
+
+label {
+    display: block;
+    margin-bottom: 0.3rem;
+}
+
+input, select, textarea {
+    font: inherit;
+    color: var(--text);
+    background: var(--panel);
+    /* width: 100vw; izlazi iz forme */
+    width: 100%;
+    padding: 0.6rem;
+    border: 1px solid var(--line);
+    border-radius: 5px;
+    margin-bottom: 1rem;
+}
+
+input:hover, select:hover, textarea:hover {
+    border-color: var(--purple);
+}
+
+.note {
+    font-size: 0.94rem;
+    margin-top: 0;
+}
+
+.contact h2:last-of-type {
+    margin-top: 3rem;
+}
+
+iframe {
+    width: 100%;
+    height: 16rem;
+    border: 0;
+}
+
+/* za manje ekrane */
+@media (max-width: 1000px) {
+    nav {
+        gap: 1rem;
+    }
+
+    .hero h1 {
+        font-size: 3.6rem;
+    }
+
+    .intro {
+        max-width: 22rem;
+        font-size: 1.1rem;
+    }
+
+    .hero {
+        padding: 3.5rem 0;
+        background-position: center, 65% center;
+    }
+
+    .dragon {
+        top: 21%;
+        right: 16%;
+        width: 29%;
+    }
+
+    .columns {
+        gap: 2rem;
+        grid-template-columns: 1.3fr 1fr;
+    }
+}
+
+@media (max-width: 760px) {
+    .bar {
+        flex-direction: column;
+        justify-content: center;
+        padding: 0.8rem 0;
+        gap: 0.3rem;
+    }
+
+    nav, .links {
+        gap: 1.2rem;
+        font-size: 0.95rem;
+    }
+
+    .hero {
+        background-image: linear-gradient(var(--background), var(--clear) 30%), url("images/valley.png");
+        background-size: 100% 64vw, auto 64vw;
+        background-position: right bottom;
+        background-repeat: no-repeat;
+        padding: 2.5rem 0 60vw;
+    }
+
+    .dragon {
+        top: auto;
+        bottom: 26vw;
+        right: 29%;
+        width: 44%;
+    }
+
+    .hero h1, h1 {
+        font-size: 2.8rem;
+    }
+
+    .intro {
+        max-width: 100%;
+    }
+
+    .columns {
+        grid-template-columns: 1fr;
+    }
+
+    .content {
+        padding: 2.5rem 0;
+    }
+}
+
+@media (max-width: 420px) {
+    .wrap {
+        width: 90%;
+    }
+
+    nav, .buttons {
+        gap: 0.75rem;
+    }
+
+    nav {
+        font-size: 0.875rem;
+        gap: 0.55rem;
+    }
+
+    .button {
+        padding: 0.65rem;
+        font-size: 0.94rem;
+    }
+
+    .hero h1, h1 {
+        font-size: 2.4rem;
+    }
+
+    th, td {
+        padding: 0.5rem;
+        font-size: 0.94rem;
+    }
+}

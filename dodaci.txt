@@ -1,0 +1,5 @@
+Na početnoj stranici u rubrici „Trenutno“ piše šta čitam, šta treniram i šta pišem.
+Ako je na uređaju uključena opcija za smanjenje pokreta, umjesto animacije zmaja prikazuje se obična slika.
+Klikom na sliku projekta otvara se slika u punoj veličini.
+Na početku bloga je spisak objava. Klik na naslov vodi direktno do te objave.
+Na stranici za kontakt može se preuzeti moja kontakt kartica i dodati u imenik.
